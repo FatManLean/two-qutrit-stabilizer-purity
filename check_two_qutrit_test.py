@@ -1,4 +1,4 @@
-"""Exact finite checks for Two-Qutrit-Error-Test.pdf. Run with Python 3.9+.
+"""Exact finite checks for Two-Qutrit-Follow-Up.pdf. Run with Python 3.9+.
 
 Uses the standard library only. No certificate data or numerical tolerances.
 This verifies the constructions; it does not prove the global v4 inequality.
@@ -56,7 +56,7 @@ def squared_modulus(c, denominator):
 
 
 def overlaps(state, denominator):
-    """Amplitudes are state[x] / denominator. Output is t, including identity."""
+    """Amplitudes are state[x] / denominator. Return t for the 80 nonidentity errors."""
     row = []
     for u, v in LABELS:
         total = [0]*9
