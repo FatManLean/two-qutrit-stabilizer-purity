@@ -13,7 +13,7 @@ This draft proposes a computer-assisted proof that the example is optimal. It al
 The draft gives the following extrema of stabilizer purity $P$ and stabilizer Rényi entropy $M_2$ over normalized pure states of two qutrits.
 
 $$
-\min P=\frac{17}{81},\qquad \max M_2=\ln\!\left(\frac{81}{17}\right).
+\min P=\frac{17}{81},\qquad \max M_2=\ln\left(\frac{81}{17}\right).
 $$
 
 The proposed equality classification gives **233,280 rays in one symmetry orbit**. Two normalized vectors that differ only by an overall phase represent the same ray.
