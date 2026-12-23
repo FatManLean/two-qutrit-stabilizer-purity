@@ -2,7 +2,7 @@
 
 **Research draft v4 · 14 December 2026 · Open for expert review**
 
-[Read the proof](Two-Qutrit-Proof-v4.pdf) · [Read the audit](Two-Qutrit-Audit-Report.pdf) · [Download the verification kit](Two-Qutrit-Audit-Kit.zip?raw=true)
+[Read the proof](Two-Qutrit-Proof-v4.pdf) · [Read the audit](Two-Qutrit-Audit-Report.pdf) · [Download the verification kit](Two-Qutrit-Audit-Kit.zip?raw=true) · [Read the follow-up note](Two-Qutrit-Follow-Up.pdf)
 
 A qutrit is a quantum system with three basis states. Nine complex numbers describe the pure state of a pair of qutrits. Can any choice of those numbers produce more quantum magic than the best known example? Here the measure of magic is the order-two stabilizer Rényi entropy.
 
@@ -51,6 +51,16 @@ PASS degree 18 separation, all weights covered
 - `sh verify.sh --records` checks the files and recorded results without repeating the proof computation.
 - To inspect the source, extract `Two-Qutrit-Audit-Kit.zip`. Inside the kit, extract `archive/Two-Qutrit-Certificate-v4.zip` for the original `verify.py`, arithmetic notes, editable manuscript, C++ code, data and reference log.
 - To repeat the separate audit, follow the kit's README. It distinguishes the original sources from the amended checks and includes the changes, controls and logs.
+
+## Follow-up note
+
+[A repeated error test with two qutrits](Two-Qutrit-Follow-Up.pdf) (4 pages, draft 1) applies the example state to a test in which the same shift or phase error strikes two identically prepared copies. A private random choice among ten explicit states misses every one of the 80 errors with probability exactly 1/90. That rate follows from a direct calculation. Its optimality, and the need for at least ten states, depend on the v4 bound and equality classification proposed above.
+
+```sh
+python3 check_two_qutrit_test.py
+```
+
+[check_two_qutrit_test.py](check_two_qutrit_test.py) needs Python 3.9 or later and only the standard library. It checks all 800 squared overlaps in exact arithmetic. It does not test the global bound.
 
 ## Review status and provenance
 
