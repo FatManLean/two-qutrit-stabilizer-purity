@@ -71,3 +71,7 @@ The audit rerun completed across two sessions. Both implementations share the ca
 For a proposed correction, please open a GitHub issue with the page or file, the disputed step, and a calculation or reproducible example where possible.
 
 The five-level counts on pages 4–6 of the audit concern a separate problem. This repository makes no claim to solve the [two-ququint problem](https://lefttosolve.com/physics/p/two-ququint-maximal-stabilizer-entropy/).
+
+## License
+
+Code, including the programs inside the verification kit: [MIT](LICENSE-MIT). Certificate data and logs: CC BY 4.0. See [LICENSE](LICENSE) for scope. The manuscripts are not covered by these licenses.
