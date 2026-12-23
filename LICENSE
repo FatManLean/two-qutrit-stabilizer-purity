@@ -1,0 +1,36 @@
+Licensing for two-qutrit-stabilizer-purity
+==========================================
+
+FatManLean grants the following licenses to the extent of the rights
+FatManLean holds in this distribution.
+
+Software
+--------
+All Python, C, C++ and shell source files (*.py, *.c, *.cpp and *.sh) use
+the MIT License. This includes the programs and the patch file
+(changes.diff) inside Two-Qutrit-Audit-Kit.zip and the archive nested in it.
+The full terms are in LICENSE-MIT.
+
+Research data
+-------------
+The numerical certificate data (*.npz and *.npy) and the text logs (*.log
+and *.txt) inside Two-Qutrit-Audit-Kit.zip and the archive nested in it are
+licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+Legal terms: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Suggested attribution:
+FatManLean (2026), two-qutrit-stabilizer-purity, research data.
+https://github.com/FatManLean/two-qutrit-stabilizer-purity
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+No claim is made to exclusive rights in facts, mathematical results or
+public-domain material.
+
+Manuscripts and notes
+---------------------
+The PDF manuscripts, their LaTeX sources and the Markdown texts,
+including the copies inside the archives, are
+outside these grants. No additional reuse license is granted here for
+those works. Third-party material remains subject to its own terms.
