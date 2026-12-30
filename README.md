@@ -99,4 +99,4 @@ The five-level counts on pages 4–6 of the audit concern a separate problem. Th
 
 ## License
 
-Papers, notes and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so anyone may share, adapt and build on them with credit. Code: [MIT](LICENSE-MIT). See [LICENSE](LICENSE) for the suggested attribution.
+Everything in this repository, including the papers, notes, data and code, is licensed under [CC BY 4.0](LICENSE) (Creative Commons Attribution 4.0 International). Anyone may share, adapt and build on it for any purpose, with credit. Suggested attribution: FatManLean (2026), two-qutrit-stabilizer-purity, https://github.com/FatManLean/two-qutrit-stabilizer-purity, CC BY 4.0.
