@@ -4,33 +4,34 @@ Licensing for two-qutrit-stabilizer-purity
 FatManLean grants the following licenses to the extent of the rights
 FatManLean holds in this distribution.
 
-Software
---------
+Papers, notes and data: CC BY 4.0
+---------------------------------
+Everything in this repository that is not software is licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0). That covers
+all manuscripts and their LaTeX sources, the Markdown texts, and all
+data, certificates and logs.
+https://creativecommons.org/licenses/by/4.0/
+Legal terms: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+This also covers the manuscripts, notes, data and logs inside
+Two-Qutrit-Audit-Kit.zip and the archive nested in it. If a file in those
+archives says otherwise about them, this file takes its place.
+
+You may copy, share, translate, adapt and build on these works for any
+purpose. Give credit, link to the license and say what you changed.
+
+Suggested attribution:
+FatManLean (2026), two-qutrit-stabilizer-purity.
+https://github.com/FatManLean/two-qutrit-stabilizer-purity
+CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+
+Software: MIT
+-------------
 All Python, C, C++ and shell source files (*.py, *.c, *.cpp and *.sh) use
 the MIT License. This includes the programs and the patch file
 (changes.diff) inside Two-Qutrit-Audit-Kit.zip and the archive nested in it.
 The full terms are in LICENSE-MIT.
 
-Research data
--------------
-The numerical certificate data (*.npz and *.npy) and the text logs (*.log
-and *.txt) inside Two-Qutrit-Audit-Kit.zip and the archive nested in it are
-licensed under
-Creative Commons Attribution 4.0 International (CC BY 4.0).
-https://creativecommons.org/licenses/by/4.0/
-Legal terms: https://creativecommons.org/licenses/by/4.0/legalcode.en
-
-Suggested attribution:
-FatManLean (2026), two-qutrit-stabilizer-purity, research data.
-https://github.com/FatManLean/two-qutrit-stabilizer-purity
-CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
-
-No claim is made to exclusive rights in facts, mathematical results or
-public-domain material.
-
-Manuscripts and notes
----------------------
-The PDF manuscripts, their LaTeX sources and the Markdown texts,
-including the copies inside the archives, are
-outside these grants. No additional reuse license is granted here for
-those works. Third-party material remains subject to its own terms.
+Third-party material remains subject to its own terms. No claim is made
+to exclusive rights in facts, mathematical results or public-domain
+material.

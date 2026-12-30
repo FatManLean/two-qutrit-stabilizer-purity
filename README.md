@@ -99,4 +99,4 @@ The five-level counts on pages 4–6 of the audit concern a separate problem. Th
 
 ## License
 
-Code, including the programs inside the verification kit: [MIT](LICENSE-MIT). Certificate data and logs: CC BY 4.0. See [LICENSE](LICENSE) for scope. The manuscripts are not covered by these licenses.
+Papers, notes and data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), so anyone may share, adapt and build on them with credit. Code: [MIT](LICENSE-MIT). See [LICENSE](LICENSE) for the suggested attribution.
